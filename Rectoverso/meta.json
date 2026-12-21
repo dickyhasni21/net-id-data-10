@@ -1,0 +1,39 @@
+{
+  "title": "Rectoverso",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Rectoverso.mp4",
+  "segmentTime": 2,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:2 (mov_text)",
+      "cues": 830,
+      "default": true
+    },
+    {
+      "id": "indonesia_forced",
+      "lang": "id",
+      "label": "Indonesia (Forced)",
+      "file": "subs/indonesia_forced.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 21,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 812,
+      "default": false
+    }
+  ],
+  "posterSource": "imdb:tt2773732",
+  "createdAt": "2026-12-21T21:35:02Z",
+  "imdbId": "tt2773732"
+}
